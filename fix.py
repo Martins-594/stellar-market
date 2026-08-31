@@ -1,6 +1,8 @@
 import re
 import sys
 
+import utils.transport
+import utils.session
 def fix_file(path):
     with open(path, "r") as f:
         content = f.read()
